@@ -50,7 +50,7 @@ export const experience: Experience[] = [
     current: false,
   },
   {
-    company: 'Telkos Gjilan',
+    company: 'Telkos LLC',
     role: 'Technical Support / Customer Support',
     period: '2023-2024',
     location: 'Gjilan, Kosovo',

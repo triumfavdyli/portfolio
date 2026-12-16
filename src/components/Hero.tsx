@@ -11,7 +11,10 @@ export default function Hero() {
   const reduce = useReducedMotion();
 
   return (
-    <section id="home" className="relative flex min-h-screen flex-col justify-end overflow-hidden">
+    <section
+      id="home"
+      className="relative flex min-h-[83svh] flex-col justify-start overflow-hidden md:min-h-screen md:justify-end"
+    >
       <div aria-hidden className="pointer-events-none absolute inset-0">
         <div className="absolute -top-40 left-1/2 h-[36rem] w-[60rem] -translate-x-1/2 rounded-full bg-accent/[0.05] blur-[120px]" />
         <div className="absolute bottom-0 right-[-10%] h-[28rem] w-[40rem] rounded-full bg-accent/[0.04] blur-[100px]" />
@@ -27,7 +30,7 @@ export default function Hero() {
         />
       </div>
 
-      <div className="container-px relative mx-auto w-full max-w-6xl pb-20 pt-36 md:pb-28">
+      <div className="container-px relative mx-auto w-full max-w-6xl pb-8 pt-16 md:pb-28 md:pt-36">
         <motion.div
           initial={reduce ? false : fade.initial}
           animate={fade.animate}
