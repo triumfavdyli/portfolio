@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" fill="none">
+  <defs>
+    <linearGradient id="background" x1="140" y1="0" x2="1260" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1b1b1e"/>
+      <stop offset="1" stop-color="#0a0a0b"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="450" y1="205" x2="760" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e8ff78"/>
+      <stop offset="1" stop-color="#66752d"/>
+    </linearGradient>
+    <linearGradient id="coverTwo" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e88969"/>
+      <stop offset="1" stop-color="#503d58"/>
+    </linearGradient>
+    <linearGradient id="coverThree" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#71a4a1"/>
+      <stop offset="1" stop-color="#263a45"/>
+    </linearGradient>
+    <linearGradient id="coverFour" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#d0a56f"/>
+      <stop offset="1" stop-color="#5a3e34"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#fff" stroke-opacity=".035"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="900" fill="url(#background)"/>
+  <rect width="1440" height="900" fill="url(#grid)"/>
+  <rect x="34" y="34" width="1372" height="832" rx="22" fill="#101012" fill-opacity=".92" stroke="#2a2a30"/>
+  <path d="M278 35V786" stroke="#2a2a30"/>
+
+  <g font-family="Inter, Arial, sans-serif">
+    <path d="M76 78h34v34H76z" rx="10" fill="#e8ff78"/>
+    <path d="M88 87v18l15-9-15-9Z" fill="#0a0a0b"/>
+    <text x="122" y="102" fill="#f4f4f5" font-size="21" font-weight="700" letter-spacing="1.5">SONORA</text>
+
+    <text x="68" y="168" fill="#777780" font-size="11" font-weight="600" letter-spacing="2">MENU</text>
+    <rect x="56" y="184" width="196" height="48" rx="10" fill="#e8ff78" fill-opacity=".1"/>
+    <rect x="56" y="184" width="3" height="48" rx="1.5" fill="#e8ff78"/>
+    <circle cx="80" cy="208" r="7" stroke="#e8ff78" stroke-width="2"/>
+    <path d="m85 213 5 5" stroke="#e8ff78" stroke-width="2" stroke-linecap="round"/>
+    <text x="105" y="213" fill="#e8ff78" font-size="14" font-weight="600">Discover</text>
+    <path d="M73 264h16v16H73zM77 259v5m8-5v5" stroke="#8b8b96" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="105" y="277" fill="#b9b9c2" font-size="14">My Library</text>
+    <path d="M74 321h15v15H74zM79 317v4m5-4v4" stroke="#8b8b96" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="105" y="334" fill="#b9b9c2" font-size="14">Playlists</text>
+    <text x="68" y="398" fill="#777780" font-size="11" font-weight="600" letter-spacing="2">YOUR PLAYLISTS</text>
+    <circle cx="81" cy="432" r="11" fill="#303036"/>
+    <path d="M78 428v8l7-4-7-4Z" fill="#b9b9c2"/>
+    <text x="105" y="437" fill="#b9b9c2" font-size="13">Late night</text>
+    <circle cx="81" cy="474" r="11" fill="#303036"/>
+    <path d="M78 470v8l7-4-7-4Z" fill="#b9b9c2"/>
+    <text x="105" y="479" fill="#b9b9c2" font-size="13">Focus mode</text>
+    <circle cx="81" cy="516" r="11" fill="#303036"/>
+    <path d="M78 512v8l7-4-7-4Z" fill="#b9b9c2"/>
+    <text x="105" y="521" fill="#b9b9c2" font-size="13">Sunday drive</text>
+
+    <rect x="326" y="65" width="354" height="42" rx="21" fill="#1d1d21" stroke="#303036"/>
+    <circle cx="350" cy="85" r="6" stroke="#8b8b96" stroke-width="1.7"/>
+    <path d="m354.5 89.5 4 4" stroke="#8b8b96" stroke-width="1.7" stroke-linecap="round"/>
+    <text x="373" y="90" fill="#777780" font-size="13">Search songs, artists, albums...</text>
+    <circle cx="1326" cy="86" r="21" fill="#27272c"/>
+    <text x="1318" y="91" fill="#e8ff78" font-size="13" font-weight="700">TA</text>
+    <text x="1221" y="91" fill="#dcdce1" font-size="13">Triumf</text>
+
+    <text x="326" y="160" fill="#e8ff78" font-size="12" font-weight="600" letter-spacing="2">MADE FOR YOU</text>
+    <text x="326" y="203" fill="#f4f4f5" font-size="32" font-weight="700">Find your next favorite</text>
+    <text x="326" y="232" fill="#8b8b96" font-size="14">Fresh sounds picked for your day.</text>
+
+    <rect x="326" y="259" width="1056" height="260" rx="16" fill="#171719" stroke="#2a2a30"/>
+    <rect x="350" y="283" width="212" height="212" rx="12" fill="url(#cover)"/>
+    <circle cx="456" cy="389" r="78" fill="#101012" fill-opacity=".88"/>
+    <circle cx="456" cy="389" r="10" fill="#e8ff78"/>
+    <circle cx="456" cy="389" r="54" stroke="#e8ff78" stroke-opacity=".35" stroke-width="2"/>
+    <path d="M456 335v108m-54-54h108" stroke="#e8ff78" stroke-opacity=".2" stroke-width="2"/>
+    <text x="597" y="320" fill="#e8ff78" font-size="11" font-weight="600" letter-spacing="2">YOUR DAILY MIX</text>
+    <text x="597" y="366" fill="#f4f4f5" font-size="30" font-weight="700">A little bit of everything</text>
+    <text x="597" y="397" fill="#a5a5ae" font-size="15">Easy listening, new discoveries, and songs you'll love.</text>
+    <text x="597" y="430" fill="#777780" font-size="13">Made for you · 32 songs</text>
+    <rect x="597" y="454" width="118" height="38" rx="19" fill="#e8ff78"/>
+    <path d="M616 465v16l13-8-13-8Z" fill="#0a0a0b"/>
+    <text x="639" y="478" fill="#0a0a0b" font-size="13" font-weight="700">PLAY MIX</text>
+
+    <text x="326" y="578" fill="#f4f4f5" font-size="20" font-weight="700">Trending now</text>
+    <text x="1288" y="578" fill="#e8ff78" font-size="12" font-weight="600">SEE ALL</text>
+    <g>
+      <rect x="326" y="598" width="52" height="52" rx="8" fill="url(#coverTwo)"/>
+      <path d="M341 635c11-18 17-28 31-20-8 14-16 21-31 20Z" fill="#f2c6a3" fill-opacity=".7"/>
+      <text x="394" y="620" fill="#f4f4f5" font-size="13" font-weight="600">Golden Hour</text>
+      <text x="394" y="640" fill="#8b8b96" font-size="11">JVKE · This Is What...</text>
+      <text x="740" y="628" fill="#8b8b96" font-size="12">3:29</text>
+      <path d="M1295 616v16m-7-8h14" stroke="#8b8b96" stroke-width="1.7" stroke-linecap="round"/>
+
+      <rect x="326" y="665" width="52" height="52" rx="8" fill="url(#coverThree)"/>
+      <circle cx="352" cy="691" r="13" stroke="#d3ece1" stroke-width="2"/>
+      <circle cx="352" cy="691" r="4" fill="#d3ece1"/>
+      <text x="394" y="687" fill="#f4f4f5" font-size="13" font-weight="600">Space Song</text>
+      <text x="394" y="707" fill="#8b8b96" font-size="11">Beach House · Depression Cherry</text>
+      <text x="740" y="695" fill="#8b8b96" font-size="12">5:20</text>
+      <path d="M1295 683v16m-7-8h14" stroke="#8b8b96" stroke-width="1.7" stroke-linecap="round"/>
+
+      <rect x="790" y="598" width="52" height="52" rx="8" fill="url(#coverFour)"/>
+      <path d="M803 638c2-20 8-29 26-30-2 17-10 27-26 30Z" fill="#f3d9b2" fill-opacity=".75"/>
+      <text x="858" y="620" fill="#f4f4f5" font-size="13" font-weight="600">Sunset Lover</text>
+      <text x="858" y="640" fill="#8b8b96" font-size="11">Petit Biscuit · Presence</text>
+      <text x="1204" y="628" fill="#8b8b96" font-size="12">3:56</text>
+      <path d="M1350 616v16m-7-8h14" stroke="#8b8b96" stroke-width="1.7" stroke-linecap="round"/>
+
+      <rect x="790" y="665" width="52" height="52" rx="8" fill="#503d58"/>
+      <path d="M803 702c9-22 20-23 27-19-7 16-14 22-27 19Z" fill="#e8b3c9" fill-opacity=".75"/>
+      <text x="858" y="687" fill="#f4f4f5" font-size="13" font-weight="600">After Dark</text>
+      <text x="858" y="707" fill="#8b8b96" font-size="11">Mr.Kitty · Time</text>
+      <text x="1204" y="695" fill="#8b8b96" font-size="12">4:17</text>
+      <path d="M1350 683v16m-7-8h14" stroke="#8b8b96" stroke-width="1.7" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <rect x="35" y="785" width="1370" height="80" rx="0 0 21 21" fill="#101012" stroke="#2a2a30"/>
+  <rect x="58" y="799" width="52" height="52" rx="8" fill="url(#cover)"/>
+  <circle cx="84" cy="825" r="17" stroke="#101012" stroke-opacity=".8" stroke-width="7"/>
+  <text x="124" y="821" fill="#f4f4f5" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600">Midnight City</text>
+  <text x="124" y="840" fill="#8b8b96" font-family="Inter, Arial, sans-serif" font-size="11">M83</text>
+  <path d="M310 824h13m-6.5-6.5v13" stroke="#8b8b96" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M618 825c0-11 13-16 21-8l-5 5h11v-11l-5 5c-13-13-35-5-35 9m72 0c0 11-13 16-21 8l5-5h-11v11l5-5c13 13 35 5 35-9" stroke="#8b8b96" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="720" cy="825" r="23" fill="#e8ff78"/>
+  <path d="M715 814v22l17-11-17-11Z" fill="#0a0a0b"/>
+  <path d="M817 817v16m-7-8h14" stroke="#8b8b96" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M622 858h386" stroke="#3a3a42" stroke-width="3" stroke-linecap="round"/>
+  <path d="M622 858h146" stroke="#e8ff78" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="768" cy="858" r="4" fill="#e8ff78"/>
+  <text x="591" y="862" fill="#777780" font-family="Inter, Arial, sans-serif" font-size="10">1:42</text>
+  <text x="1018" y="862" fill="#777780" font-family="Inter, Arial, sans-serif" font-size="10">4:03</text>
+  <path d="M1161 820h17m-14 5h14m-11 5h11" stroke="#8b8b96" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M1227 828c7-13 14-13 21 0 7 13 14 13 21 0" stroke="#8b8b96" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M1289 822h22m-22 7h15m-15 7h19" stroke="#8b8b96" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M1344 824h22" stroke="#8b8b96" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M1361 818v14" stroke="#8b8b96" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
